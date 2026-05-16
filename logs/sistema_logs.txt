@@ -1,0 +1,1 @@
+2026-05-16 01:17:41,635 - INFO - Reserva confirmada: Cliente: Pedro, Correo: pedro@example.com - Sala de juntas - Costo: 200

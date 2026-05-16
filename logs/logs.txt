@@ -1,0 +1,10 @@
+ERROR:root:Error creando cliente inválido: Nombre inválido
+ERROR:root:Error creando cliente inválido: Nombre inválido
+ERROR:root:Error creando cliente inválido: Nombre inválido
+ERROR:root:Error creando cliente inválido: Teléfono inválido
+ERROR:root:Error en reserva con duración inválida: name 'cliente1' is not defined
+ERROR:root:Error en reserva con cliente inexistente: name 'equipo' is not defined
+ERROR:root:Error: El servicio no está disponible
+ERROR:root:Error al cancelar reserva: name 'reserva2' is not defined
+2026-05-15 23:23:09,925 - ERROR - Error al confirmar reserva: Servicio no disponible
+2026-05-15 23:23:09,926 - ERROR - Error al procesar reserva: can't multiply sequence by non-int of type 'float'
